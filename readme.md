@@ -5,8 +5,8 @@
 *A short description of the keyboard/project*
 
 * Keyboard Maintainer: [Zachariah Jackson](https://github.com/dragonruler1000)
-* Hardware Supported: *The PCBs, controllers supported*
-* Hardware Availability: *Links to where you can find this hardware*
+* Hardware Supported: My custom PCB, Orpheus pico
+* Hardware Availability: [PCB](https://github.com/dragonruler1000/full-keyboard) [Orpheus pico](https://github.com/hackclub/orpheus-pico)
 
 Make example for this keyboard (after setting up your build environment):
 
@@ -23,4 +23,4 @@ See the [build environment setup](https://docs.qmk.fm/#/getting_started_build_to
 Enter the bootloader in 2 ways:
 
 * **Bootmagic reset**: Hold down the key at (0,0) in the matrix (usually the top left key or Escape) and plug in the keyboard
-* **Physical reset button**: Briefly press the button on the back of the PCB - some may have pads you must short instead
+* **Physical reset button**: Briefly press the Boot button on the pico
